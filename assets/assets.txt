@@ -1,0 +1,13 @@
+debug/debugCameraInfo.json
+fonts/arial-32.fnt
+fonts/arial-32.png
+images/axe.png
+images/background.png
+images/chicken.png
+images/corn.png
+images/fox.png
+particles/corn_burst.p
+particles/dust.p
+particles/particle.png
+sounds/damage.wav
+sounds/eating.wav
